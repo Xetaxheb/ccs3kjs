@@ -29,6 +29,7 @@ ItemEvents.modification(event => {
                 .withModifierAdded("generic.attack_damage",{amount:v[0],id:"minecraft:base_attack_damage",operation:"add_value",},slot)
                 .withModifierAdded("generic.attack_speed",{amount:v[1]-4,id:"minecraft:base_attack_speed",operation:"add_value",},slot)
                 .withModifierAdded("minecraft:player.entity_interaction_range",{amount:1,id:"minecraft:bonus_range",operation:"add_value",},slot)
+                .withModifierAdded("minecraft:player.block_interaction_range",{amount:1,id:"minecraft:bonus_range",operation:"add_value",},slot)
             i.setAttributeModifiersWithTooltip(mAM.modifiers())
         })
     })    
