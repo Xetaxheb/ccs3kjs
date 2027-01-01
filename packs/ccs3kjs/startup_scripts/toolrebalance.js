@@ -37,7 +37,7 @@ ItemEvents.modification(event => {
     ])
     tools.forEach((v,k) => {
         event.modify(k,i => {
-            i.setAttributeModifiersWithTooltip(Item.of(i.item().id).attributeModifiers.withModifierAdded("minecraft:player.block_interaction_range",{amount:1,id:"minecraft:bonus_range",operation:"add_value",},slot).withModifierAdded("minecraft:player.entity_interaction_range",{amount:1,id:"minecraft:bonus_range",operation:"add_value",},"mainhand").modifiers())
+            i.setAttributeModifiersWithTooltip(Item.of(i.item().id).attributeModifiers.withModifierAdded("minecraft:player.block_interaction_range",{amount:1,id:"minecraft:bonus_range",operation:"add_value",},"mainhand").withModifierAdded("minecraft:player.entity_interaction_range",{amount:1,id:"minecraft:bonus_range",operation:"add_value",},"mainhand").modifiers())
             i.setTier(t => {
                 t.setSpeed(v[1])
                 t.setEnchantmentValue(v[3])
