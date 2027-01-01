@@ -9,7 +9,7 @@ PortalEvents.register(event => {
         ['alexdims:alextoxic',['minecraft:lime_dye','0x70b919']],
     ])
     alexdim.forEach((v,k) => {
-        event.create().frameBlock("")
+        event.create().frameBlock("minecraft:obsidian")
             .lightWithItem(v[0])
             .tint(v[1])
             .setDestination(k)
