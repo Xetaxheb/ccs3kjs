@@ -14,6 +14,10 @@ PortalEvents.register(event => {
             .tint(v[2],v[3],v[4])
             .setDestination(k)
             .onlyLightInOverworld()
+            .forcedSize(4,5)
+            .beforeTeleportation(entity => {
+                return entity instanceof Player ? ShouldTP.CONTINUE : ShouldTP.CANCEL
+            })
     })
 })
 
