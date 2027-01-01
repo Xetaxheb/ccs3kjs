@@ -1,17 +1,17 @@
 PortalEvents.register(event => {
     const alexdim = new Map([
-        ['alexdims:draft',['minecraft:pale_oak_planks','minecraft:white_dye','0xe9ecec']],
-        ['alexdims:alexabyss',['minecraft:dark_oak_planks','minecraft:black_dye','0x141519']],
-        ['alexdims:alexcandy',['minecraft:cherry_planks','minecraft:pink_dye','0xed8dac']],
-        ['alexdims:alexforlorn',['minecraft:spruce_planks','minecraft:brown_dye','0x724728']],
-        ['alexdims:alexmag',['minecraft:acacia_planks','minecraft:blue_dye','0x35399d']],
-        ['alexdims:alexprim',['minecraft:birch_planks','minecraft:yellow_dye','0xf8c627']],
-        ['alexdims:alextoxic',['minecraft:jungle_planks','minecraft:lime_dye','0x70b919']],
+        ['alexdims:draft',['minecraft:pale_oak_planks','minecraft:white_dye',233,236,236]],
+        ['alexdims:alexabyss',['minecraft:dark_oak_planks','minecraft:black_dye',20,21,25]],
+        ['alexdims:alexcandy',['minecraft:cherry_planks','minecraft:pink_dye',255,148,164]],
+        ['alexdims:alexforlorn',['minecraft:spruce_planks','minecraft:brown_dye',114,71,40]],
+        ['alexdims:alexmag',['minecraft:acacia_planks','minecraft:blue_dye',53,57,157]],
+        ['alexdims:alexprim',['minecraft:birch_planks','minecraft:yellow_dye',248,198,39]],
+        ['alexdims:alextoxic',['minecraft:jungle_planks','minecraft:lime_dye',112,185,25]],
     ])
     alexdim.forEach((v,k) => {
         event.create().frameBlock(v[0])
             .lightWithItem(v[1])
-            .tint(v[2])
+            .tint(v[2],v[3],v[4])
             .setDestination(k)
             .onlyLightInOverworld()
     })
